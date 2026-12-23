@@ -5,6 +5,9 @@ A festive quiz built with HTML, CSS and vanilla JavaScript. No frameworks, no bu
 ## Run it
 Open `index.html` in a modern browser.
 
+## VIDEO DEMONSTRATION LINK
+https://youtu.be/jcRCpKJZeHw
+
 ## Features
 - Easy (20s), Medium (25s) and Hard (30s) levels, 10 questions each
 - Countdown timer, progress bar, instant feedback and score
